@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/dcg0/DC-carECU/actions/workflows/security.yml"><img src="https://github.com/dcg0/DC-carECU/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
   <a href="https://github.com/dcg0/DC-carECU/actions/workflows/codeql.yml"><img src="https://github.com/dcg0/DC-carECU/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
-  <a href="https://github.com/dcg0/DC-carECU/security"><img src="https://img.shields.io/badge/security-policy-available-176b46" alt="Security policy available"></a>
+  <a href="https://github.com/dcg0/DC-carECU/security"><img src="https://img.shields.io/badge/security-policy%20available-176b46?logo=github" alt="Security policy available"></a>
 </p>
 
 🔗 [Página oficial](https://dcg0.github.io/DC-carECU/)
