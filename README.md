@@ -11,6 +11,7 @@
 ## 🔐 Seguridad
 
 Consulta la [política de seguridad](SECURITY.md) para reportar vulnerabilidades de forma privada. Los checks estáticos y el análisis CodeQL se ejecutan en GitHub Actions; Dependabot mantiene actualizadas sus acciones.
+El `.gitignore` conserva las reglas específicas del proyecto y añade patrones portables del `.gitignore` universal rastreado en [DC-LAB](https://github.com/dcg0/DC-LAB).
 
 ![DC-carECU — Diagnóstico Automotriz](1.png)
 

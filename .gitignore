@@ -18,3 +18,20 @@ Thumbs.db
 *.log
 *.tmp
 *.swp
+
+# Portable DC-LAB defaults for generated files and local tooling
+**/node_modules
+.pnpm-store/
+dist/
+build/
+coverage/
+*.pid
+*.pid.lock
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+.parcel-cache/
+tmp/
+temp/
