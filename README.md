@@ -35,17 +35,17 @@ Tu auto en la palma de tu mano, a donde quiera que vayas.
 ## 📲 Todas las Aplicaciones
 
 ### 1. 🚗 DCtune (DCtunelm327)
-App personalizada con nombre y logo propio. Versión Release limpia, sin Debug.
-- [Descargar DCtune APK](https://github.com/dcg0/DCtunelm327/actions)
+App personalizada con nombre y logo propio. Sin release publicado: no hay APK directo todavía.
 - [Ver repositorio DCtunelm327](https://github.com/dcg0/DCtunelm327)
 
-### 2. 🔧 DC-ELM327
-APK con Bluetooth/BLE, USB, Wi-Fi/red, modo Demo, datos en vivo, gráficas, dashboard, HUD, códigos DTC, exportación CSV y soporte de plugins.
-- [Descargar DC-ELM327 APK](https://github.com/dcg0/DC-ELM327/actions)
+### 2. 🔧 DC-ELM327 · Debug
+APK **Debug v2.7.10-debug** con Bluetooth/BLE, USB, Wi-Fi/red, modo Demo, datos en vivo, gráficas, dashboard, HUD, códigos DTC, exportación CSV y soporte de plugins.
+- [Descargar DC-ELM327-debug.apk](https://github.com/dcg0/DC-ELM327/releases/download/v2.7.10-debug/DC-ELM327-debug.apk)
+- [Ver release v2.7.10-debug](https://github.com/dcg0/DC-ELM327/releases/tag/v2.7.10-debug)
 - [Ver repositorio DC-ELM327](https://github.com/dcg0/DC-ELM327)
 
-### 3. 🛠️ DC-ELM327 HC
-Versión con Bluetooth clásico SPP/BLE, escaneo de adaptadores, sensores OBD-II, terminal AT, diagnóstico DTC y reporte PDF.
+### 3. 🛠️ DC-ELM327 HC · Release
+Versión **Release v0.1.0** con Bluetooth clásico SPP/BLE, escaneo de adaptadores, sensores OBD-II, terminal AT, diagnóstico DTC y reporte PDF.
 - [Descargar app-release.apk](https://github.com/dcg0/DC-elm327HC/releases/download/v0.1.0/app-release.apk)
 - [Ver release v0.1.0](https://github.com/dcg0/DC-elm327HC/releases/tag/v0.1.0)
 - [Ver repositorio DC-elm327HC](https://github.com/dcg0/DC-elm327HC)
@@ -56,10 +56,13 @@ Versión con Bluetooth clásico SPP/BLE, escaneo de adaptadores, sensores OBD-II
   <img src="DCELM327.png" alt="DC-ELM327 — Diagnóstico y Monitoreo Automotriz" width="95%">
 </p>
 
-### 4. ⚡ DCcecuelm327
-Construcción alternativa para diagnóstico ELM327. Versión Release.
-- [Descargar DCcecuelm327 APK](https://github.com/dcg0/DCcecuelm327/actions)
-- [Ver repositorio DCcecuelm327](https://github.com/dcg0/DCcecuelm327)
+### 4. ⚡ DCecuelm327 · Debug
+Construcción alternativa **Debug build-1** para diagnóstico ELM327.
+- [Descargar androbd-debug.apk](https://github.com/dcg0/DCecuelm327/releases/download/build-1/androbd-debug.apk)
+- [Ver release build-1](https://github.com/dcg0/DCecuelm327/releases/tag/build-1)
+- [Ver repositorio DCecuelm327](https://github.com/dcg0/DCecuelm327)
+
+> **Nota:** `DCcecuelm327` es un repositorio separado, sin releases ni tags publicados y sin APK directo. Consulta su [repositorio](https://github.com/dcg0/DCcecuelm327).
 
 ## 📂 Archivos incluidos
 | Archivo | Descripción |
