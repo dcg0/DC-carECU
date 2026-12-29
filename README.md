@@ -62,7 +62,7 @@ Construcción alternativa **Debug build-1** para diagnóstico ELM327.
 - [Ver release build-1](https://github.com/dcg0/DCecuelm327/releases/tag/build-1)
 - [Ver repositorio DCecuelm327](https://github.com/dcg0/DCecuelm327)
 
-> **Nota:** `DCcecuelm327` es un repositorio separado, sin releases ni tags publicados y sin APK directo. Consulta su [repositorio](https://github.com/dcg0/DCcecuelm327).
+> **Nota:** La descarga de arriba proviene del repositorio `DCecuelm327`, que publica el release `build-1` con el APK `androbd-debug.apk`. `DCcecuelm327` es un repositorio distinto, sin releases ni tags publicados y sin APK directo. Consulta su [repositorio](https://github.com/dcg0/DCcecuelm327).
 
 ## 📂 Archivos incluidos
 | Archivo | Descripción |
@@ -85,7 +85,7 @@ Construcción alternativa **Debug build-1** para diagnóstico ELM327.
 - [DCtunelm327](https://github.com/dcg0/DCtunelm327)
 - [DC-ELM327](https://github.com/dcg0/DC-ELM327)
 - [DC-elm327HC](https://github.com/dcg0/DC-elm327HC)
-- [DCcecuelm327](https://github.com/dcg0/DCcecuelm327)
+- [DCecuelm327](https://github.com/dcg0/DCecuelm327)
 
 ---
 
